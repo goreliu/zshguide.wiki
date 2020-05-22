@@ -1,1 +1,1 @@
-Welcome to the zshguide wiki!
+在线文档：https://zshguide.readthedocs.io/zh/latest/
